@@ -1,3 +1,5 @@
+
+
 # FastAPI Allure Pytest Template
 
 This repository provides a quick start template for building APIs with FastAPI, testing with Pytest, and generating beautiful test reports using Allure. The goal is to enable developers to quickly create and deploy APIs to platforms like Render or Railway.
@@ -152,6 +154,7 @@ uvicorn app.main:app --reload
 The application will be available at `http://127.0.0.1:8000`.
 
 **Available endpoints:**
+- Root endpoint: `http://127.0.0.1:8000/`
 - Health check: `http://127.0.0.1:8000/health`
 - API documentation: `http://127.0.0.1:8000/docs`
 - Hello World: `http://127.0.0.1:8000/api/v1/hello`
@@ -372,6 +375,7 @@ Before deploying to any platform:
 
    # Verify the app starts correctly
    uv run uvicorn app.main:app --host 0.0.0.0 --port 8000
+   0
    ```
 
 2. **Update dependencies and lock file:**
